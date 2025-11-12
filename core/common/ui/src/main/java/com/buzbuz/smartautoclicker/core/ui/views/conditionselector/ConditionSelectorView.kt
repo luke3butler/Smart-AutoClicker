@@ -220,6 +220,6 @@ class ConditionSelectorView(
 /**
  * The minimum size of the capture.
  * Final results will not always be the size, as it is relative to the capture viewport, but we just don't want a
- * null result.
+ * null result. Reduced to 10 pixels to allow detection of smaller UI elements like icons.
  */
-private const val CAPTURE_MINIMUM_SIZE = 50f
+private const val CAPTURE_MINIMUM_SIZE = 10f
